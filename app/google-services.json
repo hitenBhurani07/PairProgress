@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "629674803626",
+    "project_id": "pairprogress-14cad",
+    "storage_bucket": "pairprogress-14cad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629674803626:android:726d814e3b68e386fa6bd3",
+        "android_client_info": {
+          "package_name": "com.hiten.pairprogress"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "629674803626-3a872jlpo145q68fimjd72huoqtvca02.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQO4X2ivyGfVVZ3AWFZHVJkHHu-s3kQl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "629674803626-3a872jlpo145q68fimjd72huoqtvca02.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

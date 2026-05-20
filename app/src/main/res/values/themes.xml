@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PairProgress" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#181F2A</item>
+        <item name="android:statusBarColor">#181F2A</item>
+        <item name="android:windowSplashScreenBackground">#181F2A</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#181F2A</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo_v2</item>
+    </style>
+</resources>
